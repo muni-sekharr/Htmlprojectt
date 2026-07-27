@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="forms.html" method="post">
+
+       <h1>Course registration Form</h1>
+       <table>
+        <tr>
+            <td>First Name:</td>
+            <td><input type="text" name="first_name" placeholder="Katarimuni"></td>
+        </tr>
+<tr>
+            <td>Last Name:</td>
+            <td><input type="text" name="last_name" placeholder="Sekhar"></td>
+</tr>
+<tr>
+            <td>Email:</td>
+            <td><input type="email" name="email" placeholder="Enter your email"></td>
+</tr>
+<tr>
+    <td>mobile Number:</td>
+    <td><input type="mobilenumber" ></td>
+</tr>
+<tr>
+            <td>Course:</td>
+            <td>
+                <select name="course">
+                    <option value="python">Python</option>
+                    <option value="java">Java</option>
+                    <option value="javascript">JavaScript</option>
+                </select>
+            </td>
+</tr>
+<tr>
+            <td>Gender:</td>    
+            <td>
+                <input type="radio" name="gender" value="male" > Male
+                <input type="radio" name="gender" value="female" > Female
+                <input type="radio" name="gender" value="female" > Other
+            </td>
+</tr>
+    <tr>
+           <td>Country:</td>
+           <td>
+               <select name="country">
+                   <option value="india">India</option>
+                   <option value="usa">USA</option>
+                   <option value="uk">UK</option>
+                   <option value="canada">Canada</option>
+               </select>
+           </td>
+       </tr>
+    </tr>
+<tr>
+    <td><label for="choose file"> Choose File</label></td>
+    <td><input type="file" name="file" id="choose file"></td>
+</tr>
+<tr>
+    <td> <input type="reset"></td>
+</tr>
+
+       </table>
+
+       <table>
+        <tr>
+    <h2>Course Details</h2>
+
+</tr>
+
+    <tr>
+        <td><label for="course details">Course Details</label></td>
+        <td><select name="course details">
+            <option value="python">Python</option>
+            <option value="java">Java</option>
+            <option value="javascript">JavaScript</option></td>
+    </tr>
+        <tr> 
+            <td>Delivery Mode</td>
+            <td><input type="checkbox" name="delivery mode" value="online">Online
+                <input type="checkbox" name="delivery mode" value="offline">Offline</td>
+        </tr>
+
+        <tr>
+            <td>Instite Name</td>
+            <td><input type="text" name="institution" placeholder="Enter your institution"></td>
+        </tr>
+        <tr>
+            <td>Comments:</td>
+            <td><textarea name="comments" rows="4" cols="50" placeholder="Enter your comments"></textarea></td>
+        </tr>
+        <tr>
+            <td><input type="submit" value="Submit"></td>
+        </tr>
+       </table>
+    </form>
+
+<p align="center">
+     <a href="Mainproject.html">BACK</a></p> 
+
+</body>
+</html>
